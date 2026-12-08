@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+- No functional changes. The source repository moved to github.com/hubris-pro/n8n-nodes-max-messenger; package links and provenance now point there.
+
 ## 0.1.4
 
 - No functional changes. Re-published for the n8n verification pre-check once npm started reporting download statistics for the package.
